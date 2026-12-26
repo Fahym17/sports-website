@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Solista Sports Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="images/logo.png" alt="Solista logo">Solista Sports Club</div>
+    <nav><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="register.html" class="active">Register</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>Register</h1>
+    <p class="msg" id="done">Registration form submitted (demo only, nothing is saved).</p>
+    <form action="#done" method="get">
+      <label for="name">Full name</label><input type="text" id="name" name="name" required>
+      <label for="email">Email</label><input type="email" id="email" name="email" required>
+      <label for="password">Password (at least 8 characters)</label><input type="password" id="password" minlength="8" required>
+      <label for="phone">Phone</label><input type="tel" id="phone" name="phone">
+      <label for="sport">Favourite sport</label>
+      <select id="sport" name="sport"><option>Cricket</option><option>Football</option><option>Hockey</option><option>Badminton</option><option>Tennis</option><option>Swimming</option><option>Athletics</option></select>
+      <label>Skill level</label>
+      <input type="radio" name="level" value="beginner" checked>Beginner <input type="radio" name="level" value="advanced">Advanced
+      <label><input type="checkbox" required>I agree to the club rules</label>
+      <button type="submit">Register</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 Solista Sports Club, Islamabad. <a href="contact.html">Contact us</a></p>
+  </footer>
+</body>
+</html>

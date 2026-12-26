@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Solista Sports Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="images/logo.png" alt="Solista logo">Solista Sports Club</div>
+    <nav><ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>Contact Us</h1>
+    <ul><li>Address: 12 Stadium Road, Islamabad (sample)</li><li>Email: <a href="mailto:info@solista.example">info@solista.example</a></li><li>Phone: <a href="tel:+920000000000">+92 000 0000000</a></li></ul>
+    <h2>Send a message</h2>
+    <p class="msg" id="sent">Thank you. Your message form was submitted (demo only).</p>
+    <form action="#sent" method="get">
+      <label for="name">Name</label><input type="text" id="name" name="name" required>
+      <label for="email">Email</label><input type="email" id="email" name="email" required>
+      <label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 Solista Sports Club, Islamabad. <a href="contact.html">Contact us</a></p>
+  </footer>
+</body>
+</html>
